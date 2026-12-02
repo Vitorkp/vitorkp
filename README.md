@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Vitor Kannã 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Front-end</b> · Porto Alegre, RS<br>
+  <b>Desenvolvedor Full-Stack</b> · Porto Alegre, RS<br>
   Aberto a oportunidades de <b>estágio e vaga júnior</b>
 </p>
 
